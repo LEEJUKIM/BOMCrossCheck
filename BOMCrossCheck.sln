@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36324.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOMCrossCheck", "BOMCrossCheck\BOMCrossCheck.csproj", "{2CA03DF8-9295-4BCE-B0D1-9F54B7EB79AE}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "BOMCrossCheck.Setup", "BOMCrossCheck.Setup\BOMCrossCheck.Setup.vdproj", "{1711486E-B634-439F-9545-6A6095DA9350}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2CA03DF8-9295-4BCE-B0D1-9F54B7EB79AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CA03DF8-9295-4BCE-B0D1-9F54B7EB79AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CA03DF8-9295-4BCE-B0D1-9F54B7EB79AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CA03DF8-9295-4BCE-B0D1-9F54B7EB79AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1711486E-B634-439F-9545-6A6095DA9350}.Debug|Any CPU.ActiveCfg = Debug
+		{1711486E-B634-439F-9545-6A6095DA9350}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {250C9ACE-0928-420F-8A67-A60A092FAB12}
+	EndGlobalSection
+EndGlobal

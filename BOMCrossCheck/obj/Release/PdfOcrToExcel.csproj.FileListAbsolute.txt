@@ -1,0 +1,54 @@
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\x86\leptonica-1.82.0.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\x86\tesseract50.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\x64\leptonica-1.82.0.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\x64\tesseract50.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\x64\pdfium.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\img\Hana-Electronics_logo.png
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ClosedXML.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ClosedXML.Parser.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\DocumentFormat.OpenXml.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\DocumentFormat.OpenXml.Framework.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelDataReader.DataSet.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelDataReader.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelNumberFormat.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\Microsoft.Bcl.HashCode.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\PdfiumViewer.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\RBush.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\SixLabors.Fonts.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Buffers.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Memory.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Numerics.Vectors.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Text.Encoding.CodePages.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\Tesseract.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ClosedXML.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ClosedXML.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ClosedXML.Parser.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\DocumentFormat.OpenXml.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\DocumentFormat.OpenXml.Framework.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelDataReader.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelDataReader.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelDataReader.DataSet.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelDataReader.DataSet.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\ExcelNumberFormat.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\Microsoft.Bcl.HashCode.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\PdfiumViewer.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\RBush.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\SixLabors.Fonts.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Buffers.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Memory.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Numerics.Vectors.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\System.Text.Encoding.CodePages.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\nl\PdfiumViewer.resources.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\PdfOcrToExcel.hanaelectronics.resources
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\PdfOcrToExcel.ProgressForm.resources
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\PdfOcrToExcel.Properties.Resources.resources
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\PdfOcrToExcel.csproj.GenerateResource.cache
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\PdfOcrToExcel.csproj.CoreCompileInputs.cache
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\PdfOcrToExcel.csproj.CopyComplete
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\SPD TEST AUTO CHECK.exe.config
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\SPD TEST AUTO CHECK.exe
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Release\SPD TEST AUTO CHECK.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\SPD TEST AUTO CHECK.exe
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Release\SPD TEST AUTO CHECK.pdb

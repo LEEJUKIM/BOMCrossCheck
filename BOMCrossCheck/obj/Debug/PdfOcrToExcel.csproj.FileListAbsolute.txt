@@ -1,0 +1,55 @@
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\x86\leptonica-1.82.0.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\x86\tesseract50.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\x64\leptonica-1.82.0.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\x64\tesseract50.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\x64\pdfium.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\img\Hana-Electronics_logo.png
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ClosedXML.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ClosedXML.Parser.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\DocumentFormat.OpenXml.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelDataReader.DataSet.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelDataReader.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelNumberFormat.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\PdfiumViewer.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\RBush.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\SixLabors.Fonts.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Buffers.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Memory.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Numerics.Vectors.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Text.Encoding.CodePages.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\Tesseract.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ClosedXML.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ClosedXML.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ClosedXML.Parser.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\DocumentFormat.OpenXml.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelDataReader.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelDataReader.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelDataReader.DataSet.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelDataReader.DataSet.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\ExcelNumberFormat.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\PdfiumViewer.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\RBush.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\SixLabors.Fonts.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Buffers.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Memory.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Numerics.Vectors.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\System.Text.Encoding.CodePages.xml
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\nl\PdfiumViewer.resources.dll
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.hanaelectronics.resources
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.ProgressForm.resources
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.Properties.Resources.resources
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.csproj.GenerateResource.cache
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.csproj.CoreCompileInputs.cache
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.csproj.CopyComplete
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\PdfOcrToExcel.csproj.AssemblyReference.cache
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\SPD TEST AUTO CHECK.exe.config
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\SPD TEST AUTO CHECK.exe
+D:\work\PdfOcrToExcel\PdfOcrToExcel\bin\Debug\SPD TEST AUTO CHECK.pdb
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\SPD TEST AUTO CHECK.exe
+D:\work\PdfOcrToExcel\PdfOcrToExcel\obj\Debug\SPD TEST AUTO CHECK.pdb
